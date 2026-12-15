@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | STRIVO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">STRIVO<span>.</span></a>
+
+            <nav>
+                <a href="index.html">Beranda</a>
+                <a href="produk.html">Produk</a>
+                <a href="keranjang.html">Keranjang</a>
+                <a href="pesanan.html">Pesanan</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Checkout -->
+    <main class="container section">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">SELANGKAH LAGI</p>
+                <h1>Checkout</h1>
+                <p>Lengkapi informasi pengiriman pesananmu.</p>
+            </div>
+        </div>
+
+        <div class="checkout-layout">
+
+            <!-- Form Data Pembeli -->
+            <section class="checkout-form">
+                <h2>Informasi Pembeli</h2>
+
+                <form id="checkout-form">
+
+                    <div class="form-group">
+                        <label for="customer-name">Nama Lengkap</label>
+                        <input
+                            type="text"
+                            id="customer-name"
+                            name="name"
+                            placeholder="Masukkan nama lengkap"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customer-phone">Nomor Telepon</label>
+                        <input
+                            type="tel"
+                            id="customer-phone"
+                            name="phone"
+                            placeholder="Contoh: 081234567890"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customer-address">Alamat Lengkap</label>
+                        <textarea
+                            id="customer-address"
+                            name="address"
+                            rows="4"
+                            placeholder="Masukkan alamat lengkap pengiriman"
+                            required
+                        ></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="payment-method">Metode Pembayaran</label>
+                        <select id="payment-method" name="payment" required>
+                            <option value="">Pilih metode pembayaran</option>
+                            <option value="Transfer Bank">Transfer Bank</option>
+                            <option value="COD">Cash on Delivery (COD)</option>
+                            <option value="E-Wallet">E-Wallet</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">
+                        Buat Pesanan
+                    </button>
+
+                </form>
+            </section>
+
+            <!-- Ringkasan Pesanan -->
+            <aside class="summary-card">
+                <h2>Ringkasan Pesanan</h2>
+
+                <div id="checkout-items">
+                    <!-- Produk pesanan ditampilkan melalui JavaScript -->
+                </div>
+
+                <div class="summary-divider"></div>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <strong id="checkout-subtotal">Rp0</strong>
+                </div>
+
+                <div class="summary-row">
+                    <span>Ongkir</span>
+                    <strong id="checkout-shipping">Rp0</strong>
+                </div>
+
+                <div class="summary-divider"></div>
+
+                <div class="summary-row total-row">
+                    <span>Total</span>
+                    <strong id="checkout-total">Rp0</strong>
+                </div>
+
+            </aside>
+
+        </div>
+    </main>
+
+    <div id="toast" class="toast"></div>
+
+    <!-- JavaScript -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="app.js"></script>
+
+    <script>
+        renderCheckout();
+    </script>
+
+</body>
+</html>

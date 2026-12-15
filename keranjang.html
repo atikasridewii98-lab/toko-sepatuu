@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keranjang | STRIVO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">STRIVO<span>.</span></a>
+
+            <nav>
+                <a href="index.html">Beranda</a>
+                <a href="produk.html">Produk</a>
+                <a href="keranjang.html" class="active">Keranjang</a>
+                <a href="pesanan.html">Pesanan</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Keranjang -->
+    <main class="container section">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">BELANJA KAMU</p>
+                <h1>Keranjang Belanja</h1>
+                <p>Periksa kembali sepatu pilihanmu sebelum checkout.</p>
+            </div>
+        </div>
+
+        <div class="cart-layout">
+
+            <!-- Daftar Produk -->
+            <section class="cart-items-section">
+                <div id="cart-items">
+                    <!-- Produk keranjang akan ditampilkan melalui JavaScript -->
+                </div>
+
+                <div id="empty-cart" class="empty-state" style="display: none;">
+                    <h3>Keranjang masih kosong</h3>
+                    <p>Yuk, temukan sepatu favoritmu!</p>
+                    <a href="produk.html" class="btn btn-primary">
+                        Lihat Produk
+                    </a>
+                </div>
+            </section>
+
+            <!-- Ringkasan Belanja -->
+            <aside class="summary-card">
+                <h2>Ringkasan Belanja</h2>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <strong id="cart-subtotal">Rp0</strong>
+                </div>
+
+                <div class="summary-row">
+                    <span>Ongkir</span>
+                    <strong id="cart-shipping">Rp0</strong>
+                </div>
+
+                <div class="summary-divider"></div>
+
+                <div class="summary-row total-row">
+                    <span>Total</span>
+                    <strong id="cart-total">Rp0</strong>
+                </div>
+
+                <a href="checkout.html"
+                   id="cart-checkout-btn"
+                   class="btn btn-primary btn-block">
+                    Lanjut Checkout
+                </a>
+
+                <a href="produk.html" class="continue-shopping">
+                    ← Lanjut Belanja
+                </a>
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- Notifikasi -->
+    <div id="toast" class="toast"></div>
+
+    <!-- JavaScript -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="app.js"></script>
+    <script>
+        renderCart();
+    </script>
+
+</body>
+</html>

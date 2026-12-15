@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riwayat Pesanan | STRIVO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    
+<header class="navbar">
+    <div class="container nav-container">
+
+        <a href="index.html" class="brand-mark">
+            STRIVO<span>.</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Beranda</a>
+            <a href="produk.html">Produk</a>
+            <a href="keranjang.html">Keranjang</a>
+            <a href="pesanan.html" class="active">Pesanan</a>
+        </nav>
+
+    </div>
+</header>
+
+
+    <!-- Riwayat Pesanan -->
+    <main class="container section">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">PESANAN KAMU</p>
+                <h1>Riwayat Pesanan</h1>
+                <p>Lihat daftar pesanan yang pernah kamu buat.</p>
+            </div>
+        </div>
+
+        <section id="order-history">
+            <!-- Riwayat pesanan akan ditampilkan melalui JavaScript -->
+        </section>
+
+        <div id="empty-orders" class="empty-state" style="display: none;">
+            <h3>Belum Ada Pesanan</h3>
+            <p>Kamu belum melakukan pemesanan produk.</p>
+            <a href="produk.html" class="btn btn-primary">
+                Mulai Belanja
+            </a>
+        </div>
+    </main>
+
+    <!-- Notifikasi -->
+    <div id="toast" class="toast"></div>
+
+    <!-- JavaScript -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="app.js"></script>
+    <script>
+        renderOrders();
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Koleksi Sepatu | STRIVO</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="site-header">
+
+        <a href="index.html" class="brand">
+            <span class="brand-mark">STRIVO.</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Beranda</a>
+            <a href="produk.html" class="active">Koleksi</a>
+            <a href="pesanan.html">Pesanan</a>
+        </nav>
+
+        <a href="keranjang.html" class="cart-link">
+            Keranjang
+            <span class="cart-count" id="cart-count">0</span>
+        </a>
+
+    </header>
+
+
+    <!-- BAGIAN KOLEKSI -->
+    <main class="container">
+
+        <section class="page-intro">
+
+            <p class="eyebrow">STRIVO COLLECTION</p>
+
+            <h1>Find your sole.</h1>
+
+            <p>
+                Temukan sepatu favoritmu dan lengkapi
+                setiap langkah dengan gaya terbaik.
+            </p>
+
+        </section>
+
+
+        <!-- PENCARIAN DAN FILTER -->
+        <section class="catalog-tools">
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="search-product"
+                    placeholder="Cari nama sepatu..."
+                >
+
+            </div>
+
+
+            <div class="filter-row">
+
+                <select id="filter-category">
+
+                    <option value="">Semua Kategori</option>
+
+                    <option value="Casual">Casual</option>
+
+                    <option value="Running">Running</option>
+
+                    <option value="Lifestyle">Lifestyle</option>
+
+                </select>
+
+
+                <select id="sort-price">
+
+                    <option value="">Urutkan Harga</option>
+
+                    <option value="low">Harga Terendah</option>
+
+                    <option value="high">Harga Tertinggi</option>
+
+                </select>
+
+            </div>
+
+        </section>
+
+
+        <!-- JUMLAH PRODUK -->
+        <p id="product-total" class="product-total">
+            Produk tersedia
+        </p>
+
+
+        <!-- DAFTAR PRODUK -->
+        <section
+            id="product-list"
+            class="product-grid">
+
+            <!-- Produk ditampilkan melalui JavaScript -->
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-content">
+
+            <div>
+                <div class="footer-brand">STRIVO.</div>
+
+                <p>
+                    Step into your style.
+                    Find your perfect sole.
+                </p>
+            </div>
+
+            <p>
+                © 2026 STRIVO. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <div id="toast" class="toast"></div>
+
+    <script src="app.js"></script>
+
+    <script>
+        renderProducts();
+
+        updateCartCount();
+    </script>
+
+</body>
+</html>
